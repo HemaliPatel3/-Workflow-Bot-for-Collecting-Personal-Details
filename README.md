@@ -51,17 +51,17 @@ ai-agent-connector/
 │── .env                    # Environment variables
 │── requirements.txt        # Python dependencies
 │── README.md               # Project documentation
+│── main.py                  
 │── app.py                  # Main Streamlit chatbot app
 │
 ├── workflow/               # Workflow logic
-│   ├── __init__.py
 │   ├── nodes.py            # Question/processing nodes
 │   ├── state.py            # State management
+│   ├── validation.py       # Input validation functions
+│   ├── graph.py       
 │
 ├── utils/                  # Utility functions
-│   ├── __init__.py
-│   ├── validation.py       # Input validation functions
-│   ├── llm_client.py       # LLM provider setup (Gemini)
+│   ├── llm.py       # LLM provider setup (Gemini)
 ```
 
 ---
