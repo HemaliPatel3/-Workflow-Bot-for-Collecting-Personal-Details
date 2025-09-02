@@ -61,7 +61,7 @@ ai-agent-connector/
 ├── utils/                  # Utility functions
 │   ├── __init__.py
 │   ├── validation.py       # Input validation functions
-│   ├── llm_client.py       # LLM provider setup (Gemini/Anthropic/OpenAI)
+│   ├── llm_client.py       # LLM provider setup (Gemini)
 ```
 
 ---
