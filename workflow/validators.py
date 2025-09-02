@@ -1,8 +1,9 @@
 import re
 
 def validate_name(text: str):
-    name = re.sub(r"[^a-zA-Z\s]", "", text).strip()
-    return name if name else None
+    if re.fullmatch(r"[A-Za-z\s]+", text.strip()):
+        return text.strip().title()
+    return None
 
 def validate_age(text: str):
     if text.isdigit() and 1 <= int(text) <= 120:
