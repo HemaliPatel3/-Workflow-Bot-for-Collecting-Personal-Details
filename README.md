@@ -93,8 +93,6 @@ Then open your browser at:
 
 * Strict input validation (alphabetic name, proper email, 10-digit mobile, etc.)
 
-* Supports multiple LLM providers (**Gemini default**, optional Anthropic/OpenAI)
-
 * Final summary displayed in a clean **table format**
 
 * Option to restart the conversation
